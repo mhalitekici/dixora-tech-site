@@ -1,0 +1,12 @@
+.agents
+.git
+.github
+.local
+.next
+.vercel
+node_modules
+docs
+test-results
+playwright-report
+.env*
+*.log

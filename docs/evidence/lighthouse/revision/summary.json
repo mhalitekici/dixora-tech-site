@@ -1,0 +1,104 @@
+[
+  {
+    "path": "/",
+    "mode": "mobile",
+    "report": "mobile-home.html",
+    "version": "13.7.0",
+    "date": "2026-12-05T17:24:32.371Z",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "lcpMs": 2500,
+    "cls": 0.02136859110443338,
+    "tbtMs": 30,
+    "scriptTransferBytes": 156626
+  },
+  {
+    "path": "/urunler/pos",
+    "mode": "mobile",
+    "report": "mobile-pos.html",
+    "version": "13.7.0",
+    "date": "2026-12-05T17:24:39.302Z",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "lcpMs": 1892,
+    "cls": 0.00007850161428628129,
+    "tbtMs": 31,
+    "scriptTransferBytes": 161897
+  },
+  {
+    "path": "/urunler/wifi",
+    "mode": "mobile",
+    "report": "mobile-wifi.html",
+    "version": "13.7.0",
+    "date": "2026-12-05T17:24:46.216Z",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "lcpMs": 2035,
+    "cls": 0.00007888011773028458,
+    "tbtMs": 23,
+    "scriptTransferBytes": 161897
+  },
+  {
+    "path": "/",
+    "mode": "desktop",
+    "report": "desktop-home.html",
+    "version": "13.7.0",
+    "date": "2026-12-05T17:24:52.945Z",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "lcpMs": 529,
+    "cls": 0.00214530459139499,
+    "tbtMs": 0,
+    "scriptTransferBytes": 156626
+  },
+  {
+    "path": "/urunler/pos",
+    "mode": "desktop",
+    "report": "desktop-pos.html",
+    "version": "13.7.0",
+    "date": "2026-12-05T17:24:59.847Z",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "lcpMs": 431,
+    "cls": 0.001505956538011445,
+    "tbtMs": 0,
+    "scriptTransferBytes": 161897
+  },
+  {
+    "path": "/urunler/wifi",
+    "mode": "desktop",
+    "report": "desktop-wifi.html",
+    "version": "13.7.0",
+    "date": "2026-12-05T17:25:06.951Z",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "lcpMs": 450,
+    "cls": 0.001506535653645948,
+    "tbtMs": 0,
+    "scriptTransferBytes": 161897
+  }
+]

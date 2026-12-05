@@ -1,0 +1,332 @@
+[
+  {
+    "mode": "desktop",
+    "direction": "wifi",
+    "timeline": [
+      {
+        "targetMs": 0,
+        "elapsedMs": 1,
+        "oldCaption": 1,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 90,
+        "elapsedMs": 98,
+        "oldCaption": 0.003,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 150,
+        "elapsedMs": 164,
+        "oldCaption": 0,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 180,
+        "elapsedMs": 181,
+        "oldCaption": 0,
+        "newCaption": 0.091,
+        "selected": true
+      },
+      {
+        "targetMs": 270,
+        "elapsedMs": 282,
+        "oldCaption": 0,
+        "newCaption": 0.934,
+        "selected": true
+      },
+      {
+        "targetMs": 330,
+        "elapsedMs": 331,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 540,
+        "elapsedMs": 548,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      }
+    ]
+  },
+  {
+    "mode": "desktop",
+    "direction": "pos",
+    "timeline": [
+      {
+        "targetMs": 0,
+        "elapsedMs": 0,
+        "oldCaption": 1,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 90,
+        "elapsedMs": 106,
+        "oldCaption": 0.003,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 150,
+        "elapsedMs": 156,
+        "oldCaption": 0,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 180,
+        "elapsedMs": 190,
+        "oldCaption": 0,
+        "newCaption": 0.092,
+        "selected": true
+      },
+      {
+        "targetMs": 270,
+        "elapsedMs": 272,
+        "oldCaption": 0,
+        "newCaption": 0.877,
+        "selected": true
+      },
+      {
+        "targetMs": 330,
+        "elapsedMs": 340,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 540,
+        "elapsedMs": 556,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      }
+    ]
+  },
+  {
+    "mode": "mobile",
+    "direction": "wifi",
+    "timeline": [
+      {
+        "targetMs": 0,
+        "elapsedMs": 3,
+        "oldCaption": 1,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 90,
+        "elapsedMs": 92,
+        "oldCaption": 0.003,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 150,
+        "elapsedMs": 157,
+        "oldCaption": 0,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 180,
+        "elapsedMs": 191,
+        "oldCaption": 0,
+        "newCaption": 0.287,
+        "selected": true
+      },
+      {
+        "targetMs": 270,
+        "elapsedMs": 274,
+        "oldCaption": 0,
+        "newCaption": 0.934,
+        "selected": true
+      },
+      {
+        "targetMs": 330,
+        "elapsedMs": 341,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 540,
+        "elapsedMs": 541,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      }
+    ]
+  },
+  {
+    "mode": "mobile",
+    "direction": "pos",
+    "timeline": [
+      {
+        "targetMs": 0,
+        "elapsedMs": 0,
+        "oldCaption": 1,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 90,
+        "elapsedMs": 92,
+        "oldCaption": 0.003,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 150,
+        "elapsedMs": 157,
+        "oldCaption": 0,
+        "newCaption": 0,
+        "selected": true
+      },
+      {
+        "targetMs": 180,
+        "elapsedMs": 191,
+        "oldCaption": 0,
+        "newCaption": 0.286,
+        "selected": true
+      },
+      {
+        "targetMs": 270,
+        "elapsedMs": 275,
+        "oldCaption": 0,
+        "newCaption": 0.935,
+        "selected": true
+      },
+      {
+        "targetMs": 330,
+        "elapsedMs": 341,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 540,
+        "elapsedMs": 540,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      }
+    ]
+  },
+  {
+    "mode": "mobile-reduced",
+    "direction": "wifi",
+    "timeline": [
+      {
+        "targetMs": 0,
+        "elapsedMs": 5,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 90,
+        "elapsedMs": 98,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 150,
+        "elapsedMs": 162,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 180,
+        "elapsedMs": 195,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 270,
+        "elapsedMs": 278,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 330,
+        "elapsedMs": 345,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 540,
+        "elapsedMs": 544,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      }
+    ]
+  },
+  {
+    "mode": "mobile-reduced",
+    "direction": "pos",
+    "timeline": [
+      {
+        "targetMs": 0,
+        "elapsedMs": 0,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 90,
+        "elapsedMs": 97,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 150,
+        "elapsedMs": 164,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 180,
+        "elapsedMs": 180,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 270,
+        "elapsedMs": 281,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 330,
+        "elapsedMs": 331,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      },
+      {
+        "targetMs": 540,
+        "elapsedMs": 546,
+        "oldCaption": 0,
+        "newCaption": 1,
+        "selected": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "name": "dixora-tech",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src tests next.config.ts playwright.config.ts",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write src tests *.ts *.mjs package.json",
+    "test": "playwright test",
+    "audit:perf": "node scripts/lighthouse.mjs",
+    "analyze": "next experimental-analyze"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "7.0.12",
+    "lucide-react": "1.88.0",
+    "motion": "15.0.1",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-hook-form": "7.92.0",
+    "server-only": "0.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.11.1",
+    "@playwright/test": "1.64.1",
+    "@tailwindcss/postcss": "4.3.4",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "chrome-launcher": "1.2.1",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.0",
+    "lighthouse": "13.7.0",
+    "playwright-core": "1.64.1",
+    "prettier": "3.9.10",
+    "tailwindcss": "4.3.4",
+    "typescript": "5.9.3"
+  }
+}
