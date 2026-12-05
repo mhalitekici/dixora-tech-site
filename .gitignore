@@ -10,3 +10,6 @@
 *.tsbuildinfo
 next-env.d.ts
 *.log
+/.open-next/
+/.wrangler/
+/.dev.vars*

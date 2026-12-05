@@ -8,3 +8,6 @@ playwright-report/
 *.log
 .env
 .env.*
+.open-next/
+.wrangler/
+.dev.vars*

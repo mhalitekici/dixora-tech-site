@@ -156,7 +156,7 @@ export default async function ProductPage({ params }: Props) {
                   alt={products.pos.screenshot.alt}
                   width={1440}
                   height={783}
-                  sizes="(max-width: 760px) 91vw, (max-width: 1300px) 61vw, 780px"
+                  unoptimized
                 />
               </div>
               <figcaption className="figure-caption">

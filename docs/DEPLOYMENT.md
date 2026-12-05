@@ -1,5 +1,22 @@
 # Dixora Tech deployment
 
+## Cloudflare Workers
+
+The corporate application has its own Worker configuration in `wrangler.jsonc`. Build from the GitHub `main` branch with Node.js 24 and run the local Workers preview before publishing.
+
+\`\`\`powershell
+npm ci
+$env:SITE_INDEXABLE = "true"
+npm run build:workers
+npx wrangler deploy --dry-run
+npm run preview:workers
+\`\`\`
+
+Authenticate Wrangler using the Cloudflare account that owns `dixoratech.com`. Publish the corporate Worker and verify the release before attaching the apex and `www` custom domains. Record the previous DNS targets and check whether any POS routes are active before replacing a target. Preserve unrelated DNS records.
+
+`LEADS_MODE=off` is configured for the initial Worker release. Configure production credentials as runtime secrets only after verifying the lead settings and approved notice below. Use the existing corporate URL as the canonical address and check the apex certificate, `www` redirect, sitemap, and product pages after cutover.
+
+
 ## Vercel preview
 
 1. Import this folder as its own Next.js project with Node.js 24 and `npm ci`. Alternatively, link this directory to a **separate** Vercel project with the authenticated CLI and run `vercel deploy`. Keep the POS project and its domains assigned to the existing application.
