@@ -17,5 +17,16 @@
   "vars": {
     "LEADS_MODE": "off",
     "SITE_INDEXABLE": "true"
-  }
+  },
+  "workers_dev": true,
+  "routes": [
+    {
+      "zone_name": "dixoratech.com",
+      "pattern": "dixoratech.com/*"
+    },
+    {
+      "zone_name": "dixoratech.com",
+      "pattern": "www.dixoratech.com/*"
+    }
+  ]
 }
